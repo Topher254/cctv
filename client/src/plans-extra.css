@@ -1,0 +1,13 @@
+/* Three plans, blank rooms that light up, and the Add room button */
+.tabs[role="tablist"] { grid-template-columns: 1fr; }
+@media (min-width: 720px) { .tabs[role="tablist"] { grid-template-columns: repeat(3, 1fr); } }
+
+.room-hit { cursor: pointer; transition: fill .15s; }
+.room.tap:hover .room-hit { fill: rgba(255, 176, 0, .26); }
+.room.on.tap:hover .room-hit { fill: rgba(255, 176, 0, .4); }
+.room:focus { outline: none; }
+.room:focus-visible .room-hit { stroke: #000; stroke-width: 2.5; }
+
+.param-add { display: grid; gap: 6px; justify-items: center; flex-shrink: 0; }
+.param-add .btn:disabled { opacity: .4; cursor: default; }
+.param-add .link:disabled { opacity: .4; cursor: default; text-decoration: none; }
